@@ -26,7 +26,7 @@ Write-Host "  Context: 256K, KV q4_0 symmetric, Flash Attention, all layers GPU,
   -c 262144 --flash-attn on `
   --cache-type-k q4_0 --cache-type-v q4_0 `
   --alias qwen3.8-27b --parallel 1 `
-  -ngl all -t 6 -ub 2048 `
+  -ngl all -t 6 -b 2048 -ub 2048 `
   --spec-type draft-mtp `
   --spec-draft-n-max 3 `
   --spec-draft-poll 1 `
